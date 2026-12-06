@@ -45,7 +45,7 @@ class Predictor(nn.Module):
         )
 
         self.norm = nn.LayerNorm(predictor_dim)
-        self.out_proj = nn.Linear(predictor_dim, encoder_dim)
+        self.out_proj = nn.Linear(predictor_dim, output_dim)
 
     def forward(
         self,
