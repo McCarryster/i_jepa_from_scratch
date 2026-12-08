@@ -42,12 +42,12 @@ def sample_block(
 
     # 3. Calculate new height and width
     block_height = int(round(math.sqrt(area * aspect_ratio))) # sqrt(4*1.5)=2.4
-    block_width = int(round(math.sqrt(area / aspect_ratio))) # sqrt(4/1.5)=1.6
+    block_width = int(round(math.sqrt(area / aspect_ratio)))  # sqrt(4/1.5)=1.6
     block_height = min(max(block_height, 1), grid_height)
     block_width = min(max(block_width, 1), grid_width)
 
     # 4. Randomly pick placement
-    start_row = rng.randint(0, grid_height - block_height) # randint(0, 0)
+    start_row = rng.randint(0, grid_height - block_height)  # randint(0, 0)
     start_column = rng.randint(0, grid_width - block_width) # randint(0, 2)
     # 1 2 3 4    1 2 3
     # 5 6 7 8 -> 5 6 7
